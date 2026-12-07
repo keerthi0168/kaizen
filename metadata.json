@@ -1,0 +1,8 @@
+{
+  "name": "KAIZEN",
+  "description": "Mobile-first dark high-contrast gym tracker with workout templates, auto rest timer, progressive overload engine, 1RM & volume charts, plateau alerts, and plate calculator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
